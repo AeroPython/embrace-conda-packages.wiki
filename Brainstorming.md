@@ -11,3 +11,4 @@
   - gcc portability, libgfortran issues
   - no custom channels on recipes
   - pinning numpy versions
+  - https://github.com/brandon-rhodes/python-sgp4/pull/13#issuecomment-174311775
